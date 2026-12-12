@@ -23,7 +23,7 @@
     "@types/tap": "18.0.0",
     "cpy-cli": "7.0.0",
     "cross-env": "10.1.0",
-    "devtools-protocol": "0.0.1766765",
+    "devtools-protocol": "0.0.1770789",
     "lighthouse": "13.8.0",
     "rimraf": "6.1.4",
     "ts-node": "10.9.2",
@@ -34,8 +34,8 @@
     "lodash-es": "4.18.1"
   },
   "resolutions": {
-    "puppeteer/**/devtools-protocol": "0.0.1766765",
-    "puppeteer-core/**/devtools-protocol": "0.0.1766765"
+    "puppeteer/**/devtools-protocol": "0.0.1770789",
+    "puppeteer-core/**/devtools-protocol": "0.0.1770789"
   },
   "volta": {
     "node": "26.15.0",
